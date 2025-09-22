@@ -1,0 +1,94 @@
+/* 🌸 Variables Barbie minimalistes */
+:root {
+  --barbie-pink: #ff69b4;
+  --barbie-purple: #c44bff;
+  --barbie-gradient: linear-gradient(135deg, #ff69b4, #c44bff);
+}
+
+/* Container principal */
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(90vh );
+  padding: 20px;
+  background: linear-gradient(135deg, #ffe6f7, #f0e6ff);
+}
+
+/* Formulaire Barbie */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(255, 105, 180, 0.3);
+  border: 2px solid rgba(255, 105, 180, 0.2);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Labels */
+.contact-form label {
+  color: var(--barbie-purple);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Inputs & Textarea */
+.contact-form input,
+.contact-form textarea {
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 2px solid #ffb3d9;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: linear-gradient(135deg, #ffffff, #ffe6f7);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--barbie-pink);
+  box-shadow: 0 0 10px rgba(255, 105, 180, 0.3);
+}
+
+/* Bouton */
+.contact-form button {
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: var(--barbie-gradient);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 105, 180, 0.4);
+}
+
+.contact-form button:hover:enabled {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 105, 180, 0.5);
+}
+
+.contact-form button:disabled {
+  background: #ffffff;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Messages */
+.info-message {
+  color: #ff6b35;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.error {
+  color: #e74c3c;
+  font-size: 0.85rem;
+  font-weight: 500;
+}

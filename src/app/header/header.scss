@@ -1,0 +1,30 @@
+nav {
+  position: fixed; /* reste en haut de l'écran */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: linear-gradient(135deg, #ff69b4, #c44bff);
+  padding: 15px 25px;
+  box-shadow: 0 2px 15px rgba(255, 105, 180, 0.3);
+}
+
+nav h1,
+nav .navbar-brand {
+  color: white;
+  font-weight: 700;
+  margin: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  padding: 8px 15px;
+  border-radius: 15px;
+  transition: background 0.3s;
+}
+
+nav a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}

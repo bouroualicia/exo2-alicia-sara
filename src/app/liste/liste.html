@@ -1,0 +1,69 @@
+<div class="barbie-container">
+  <!-- Décoration avec des cœurs flottants -->
+  <div class="floating-hearts">
+    <span class="heart">💖</span>
+    <span class="heart">✨</span>
+    <span class="heart">💕</span>
+    <span class="heart">🌸</span>
+    <span class="heart">🌺</span>
+    <span class="heart">🎀</span>
+    <span class="heart">🌸</span>
+    <span class="heart">🌺</span>
+    <span class="heart">🎀</span>
+  </div>
+
+  <div class="main-content">
+    <!-- Sidebar gauche -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2 class="sidebar-title">
+          <span class="crown">👑</span>
+          Films Barbie 
+          <span class="sparkle">✨</span>
+        </h2>
+      </div>
+      
+      <ul class="movie-list">
+        @for (film of films; track $index) {
+          <li class="movie-item">
+            <button 
+              class="movie-btn" 
+              (click)="selectFilm(film)">
+              <span class="movie-icon">🎬</span>
+              <span class="movie-title">{{ film.titre }}</span>
+            </button>
+          </li>
+        }
+      </ul>
+    </aside>
+
+    <main class="content-area">
+      @if (selectedFilm) {
+        <div class="movie-details">
+          <div class="movie-header">
+            <h1 class="movie-title-display">
+              {{ selectedFilm.titre }}
+            </h1>
+          </div>
+          
+          <div class="poster-container">
+            <img 
+              [src]="selectedFilm.affiche" 
+              [alt]="'Affiche de ' + selectedFilm.titre"
+              class="movie-poster">
+            <div class="poster-shadow"></div>
+          </div>
+        </div>
+      } @else {
+        <div class="empty-state">
+          <div class="empty-icon">🎥</div>
+          <h3 class="empty-title">Choisis un film !</h3>
+          <p class="empty-text">Clique sur un titre à gauche pour découvrir son affiche</p>
+          <div class="empty-decoration">
+            <span>✨</span><span>🌟</span><span>✨</span>
+          </div>
+        </div>
+      }
+    </main>
+  </div>
+</div>

@@ -1,1 +1,48 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+}
+
+a {
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5 {
+  font-weight: 600;
+}
+
+/* ======== NAVBAR ======== */
+.navbar {
+  background-color: #343a40;
+  padding: 0.5rem 1rem;
+}
+
+.navbar a {
+  color: #ffffff;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #0d6efd; /* bleu bootstrap */
+}
+
+/* ======== FOOTER ======== */
+footer {
+  background-color: #343a40;
+  color: white;
+  text-align: right;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 50px;
+}
+
+footer button {
+  border-radius: 20px;
+  padding: 5px 10px;
+  font-weight: 500;
+}

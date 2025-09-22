@@ -1,0 +1,52 @@
+:host {
+  display: block;
+}
+
+/* Fond rose demandé */
+.notfound-container {
+  background: #ffc1d4;     /* ✅ couleur exacte */
+  min-height: 100vh;
+  width: 100%;
+  padding: 40px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;      /* centre horizontal */
+  justify-content: center;  /* centre vertical */
+  text-align: center;
+}
+
+/* Image centrée, grande mais pas trop */
+.notfound-image {
+  display: block;
+  width: clamp(200px, 40vw, 320px); /* un peu plus grand qu'avant */
+  height: auto;
+  margin: 0 auto 12px;
+}
+
+/* Texte sous l'image : violet demandé */
+.notfound-text {
+  color: #c44bff;           
+  font-weight: 700;
+  margin: 8px 0 12px;
+}
+
+/* Lien “Retour à l’accueil” : même violet */
+.home-btn {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 2px solid #c44bff;
+  text-decoration: none;
+  color: #c44bff;           /* ✅ couleur exacte */
+  background: #fff;
+  transition: transform .2s, box-shadow .2s, background .2s, color .2s;
+}
+
+.home-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0,0,0,.12);
+  color: #c44bff;
+  background: #d380fc;
+  border-color: #c44bff;
+}

@@ -1,0 +1,22 @@
+/* 🌸 Footer Barbie Simple */
+footer {
+  background: linear-gradient(135deg, #ff69b4, #c44bff) !important;
+  box-shadow: 0 -2px 15px rgba(255, 105, 180, 0.3);
+  
+}
+
+.btn-primary {
+  background: white !important;
+  border: 2px solid #ff69b4 !important;
+  color: #c44bff !important;
+  font-weight: 600;
+  border-radius: 20px;
+  transition: all 0.3s;
+  
+}
+
+.btn-primary:hover {
+  background: #ff69b4 !important;
+  color: white !important;
+  border-color: white !important;
+}

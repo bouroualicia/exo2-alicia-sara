@@ -1,0 +1,34 @@
+<div class="contact-container">
+  <form #contactForm="ngForm" (ngSubmit)="envoyer(contactForm)" class="contact-form">
+
+    <label>Prénom:</label>
+    <input type="text" name="prenom" [(ngModel)]="prenom" required />
+    
+    <label>Nom:</label>
+    <input type="text" name="nom" [(ngModel)]="nom" required />
+
+    <label>Âge:</label>
+    <input type="number" name="age" [(ngModel)]="age" />
+
+    <label>
+      <input type="checkbox" name="hideEmail" [(ngModel)]="hideEmail" (change)="toggleHideEmail()" />
+      Hide Email
+    </label>
+
+    @if (!hideEmail) {
+      <label>Email :</label>
+      <input type="email" name="email" [(ngModel)]="email" required (blur)="onEmailBlur()" />
+
+      @if (emailInvalid) {
+        <div class="info-message">
+          Ce champ doit contenir "@"
+        </div>
+      }
+    }
+
+    <label>Commentaire:</label>
+    <textarea name="commentaire" [(ngModel)]="commentaire" required></textarea>
+
+    <button type="submit" [disabled]="!isFormValid(contactForm)">Envoyer</button>
+  </form>
+</div>

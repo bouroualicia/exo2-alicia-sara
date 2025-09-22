@@ -1,0 +1,55 @@
+.gestion-container {
+  background-color: #ffc0d2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; 
+  text-align: center;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+.gestion-card {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(196, 75, 255, 0.3);
+  padding: 20px 30px;
+  max-width: 500px;
+  width: 100%;
+  text-align: left;
+  line-height: 1.6;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.gestion-card p {
+  font-size: 1rem;
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.notfound-container {
+  background-color: #ffc0d2;
+  min-height: 100vh; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.notfound-container img {
+  max-width: 400px;
+}
+
+.notfound-text {
+  font-size: 1.3rem;
+  color: #c44bff;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

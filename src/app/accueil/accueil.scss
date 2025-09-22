@@ -1,0 +1,27 @@
+.accueil-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: calc(100vh - 80px);
+  padding-top: 20px;
+}
+
+.meme-image {
+  max-width: 90%;
+  max-height: 80vh;
+  border-radius: 5px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  object-fit: contain;
+  animation: popIn 0.6s ease-in-out;
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
